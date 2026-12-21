@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 67995,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "89cce388f41eb0f973ea36d85a01254f520a7a08158b542e9c2692ea48c4a954",
+      "sha256": "89cce388f41eb0f973ea36d85a01254f520a7a08158b542e9c2692ea48c4a954"
+    },
+    "source": {
+      "bytes": 5660,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "488cca3a609670fb105aa56a49aa1850d64af11122a4d5a3dc839f7203ca8e5e",
+      "sha256": "488cca3a609670fb105aa56a49aa1850d64af11122a4d5a3dc839f7203ca8e5e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove that the maximum normalized Laplacian edge derivative on connected simple graphs is one, as conjectured by Albright et al. (arXiv:2211.01495v2, §2.4, Conjecture 2.20, p. 14), by summing two squared projections over the spectrum. The same argument bounds the total variation of the eigenspace means, counted with multiplicity, in weighted graphs. We classify all cases of equality at both one and minus one in the unweighted case.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 67995,
+      "sha256": "89cce388f41eb0f973ea36d85a01254f520a7a08158b542e9c2692ea48c4a954",
+      "url": "/api/v1/collected-papers/albright-et-al-2023-max-edge-derivative-conjecture-2-20/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T04:56:25.880998858Z",
+    "record": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+    "repository_name": "10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at",
+    "source": {
+      "bytes": 5660,
+      "sha256": "488cca3a609670fb105aa56a49aa1850d64af11122a4d5a3dc839f7203ca8e5e",
+      "url": "/api/v1/collected-papers/albright-et-al-2023-max-edge-derivative-conjecture-2-20/files/source?version=1"
+    },
+    "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T04:56:25.880998858Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+  }
+}
